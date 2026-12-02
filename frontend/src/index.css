@@ -1,0 +1,107 @@
+/* System fonts only — works offline in the temple. Nirmala UI / Mangal (Windows)
+   and Noto (Android) include Devanagari. */
+:root {
+  --font-ui: 'Segoe UI', 'Nirmala UI', 'Noto Sans Devanagari', 'Noto Sans', Roboto, system-ui, sans-serif;
+  --font-reading: 'Noto Serif Devanagari', 'Tiro Devanagari Sanskrit', 'Nirmala UI', 'Mangal', 'Kohinoor Devanagari', Georgia, serif;
+
+  /* Day theme (default): warm paper, dark brown text, saffron/maroon accents */
+  --page: #fbf6ec;
+  --surface: #ffffff;
+  --surface-soft: #f4ead8;
+  --line: #e3d5bd;
+  --text: #2b1d12;
+  --muted: #6b5643;
+  --accent: #b4410f;
+  --accent-strong: #8c2a12;
+  --accent-soft: #fbe3cf;
+  --on-accent: #ffffff;
+  --danger: #a3221b;
+  --danger-soft: #fde7e4;
+  --focus: #1d4ed8;
+
+  --reading-size: 26px;
+
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--page);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+:root[data-theme='night'] {
+  --page: #15110d;
+  --surface: #211a14;
+  --surface-soft: #2b2219;
+  --line: #3e3226;
+  --text: #f7ecda;
+  --muted: #c9b79f;
+  --accent: #f3a14b;
+  --accent-strong: #ffc27d;
+  --accent-soft: #3a2a1a;
+  --on-accent: #1d130a;
+  --danger: #ffaaa1;
+  --danger-soft: #3d1d1a;
+  --focus: #93c5fd;
+  color-scheme: dark;
+}
+
+:root[data-text-size='medium'] { --reading-size: 21px; }
+:root[data-text-size='large'] { --reading-size: 26px; }
+:root[data-text-size='xlarge'] { --reading-size: 32px; }
+:root[data-text-size='huge'] { --reading-size: 40px; }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+a {
+  color: var(--accent-strong);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

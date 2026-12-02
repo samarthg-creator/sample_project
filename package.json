@@ -1,0 +1,12 @@
+{
+  "name": "astral-library",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix frontend",
+    "dev": "npm --prefix frontend run dev",
+    "dev:phone": "npm --prefix frontend run dev -- --host --mode phone",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint"
+  }
+}
