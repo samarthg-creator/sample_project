@@ -4,3 +4,6 @@
 /server/uploads/
 /frontend/.env*
 !/frontend/.env.example
+
+git config user.name "samarth"
+git config user.email "samarthg@indiratrade.com"
